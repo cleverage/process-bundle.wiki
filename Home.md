@@ -6,7 +6,7 @@ Basically, it will greatly ease the configuration of import and exports but can 
 # Index
 
 - [[Quickstart]]
-- [Task types]
+- [[Task types]]
 - [Custom tasks and development]
 - [Advanced worklow]
 - [Good practices]

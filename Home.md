@@ -7,7 +7,7 @@ Basically, it will greatly ease the configuration of import and exports but can 
 
 - [[Quickstart]]
 - [[Task types]]
-- [Custom tasks and development|Custom tasks]
+- [[Custom tasks and development|Custom tasks]]
 - [Advanced worklow]
 - [Good practices]
 - [Testing]

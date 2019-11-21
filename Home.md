@@ -29,8 +29,11 @@ Basically, it will greatly ease the configuration of import and exports but can 
         - [[ConstantOutputTask]]
         - [[ConstantIterableOutputTask]]
         - [[DebugTask]]
+        - [[DieTask]]
         - [[DummyTask]]
+        - [ErrorForwarderTask]
         - [[EventDispatcherTask]]
+        - [MemInfoDumpTask]
       - Data manipulation and transformations
         - [[DenormalizerTask]]
         - [[NormalizerTask]]

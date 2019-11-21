@@ -27,10 +27,10 @@ Basically, it will greatly ease the configuration of import and exports but can 
     - [Generic transformers definition]
       - Basic and debug
         - [[ConstantOutputTask|ConstantOutputTask]]
-        - [ConstantIterableOutputTask]
-        - [DebugTask]
-        - [DummyTask]
-        - [EventDispatcherTask]
+        - [[ConstantIterableOutputTask|ConstantIterableOutputTask]]
+        - [[DebugTask|DebugTask]]
+        - [[DummyTask|DummyTask]]
+        - [[EventDispatcherTask|EventDispatcherTask]]
       - Data manipulation and transformations
         - [DenormalizerTask]
         - [NormalizerTask]

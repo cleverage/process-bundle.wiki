@@ -26,7 +26,7 @@ Basically, it will greatly ease the configuration of import and exports but can 
     - [Task definition]
     - [Generic transformers definition]
       - Basic and debug
-        - [ConstantOutputTask]
+        - [[ConstantOutputTask|ConstantOutputTask]]
         - [ConstantIterableOutputTask]
         - [DebugTask]
         - [DummyTask]

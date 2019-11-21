@@ -1,6 +1,3 @@
-ConstantOutputTask
-==================
-
 Simply outputs the same configured value all the time, ignores any input
 
 Task reference

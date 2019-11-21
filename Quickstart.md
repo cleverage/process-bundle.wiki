@@ -1,6 +1,3 @@
-Quick start
-===========
-
 ## Base concepts
 
 In most application, there's always a set of workflows defining how to manage your data. It can be imports/exports, 
